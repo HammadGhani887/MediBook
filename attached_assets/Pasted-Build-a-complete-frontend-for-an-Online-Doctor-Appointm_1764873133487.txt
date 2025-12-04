@@ -1,0 +1,84 @@
+Build a complete frontend for an "Online Doctor Appointment Booking System" using:
+
+Framework: Next.js 14 (App Router) + React + TypeScript
+Styling: TailwindCSS
+State: Context API or Zustand
+API Calls: Axios (Django backend)
+
+IMPORTANT: Only create the FULL FRONTEND. No backend code.
+
+Include ALL these features and screens:
+
+1. AUTHENTICATION (frontend only)
+- Patient login / signup page
+- Doctor login / signup page
+- Admin login page
+- Store JWT token in localStorage (but fetch via dummy API placeholder)
+- Redirect based on role
+
+2. HOME PAGE
+- Hero section
+- Search doctors by specialty
+- List popular specialties
+- CTA buttons: Book Appointment, Login
+
+3. DOCTOR MODULE
+✔ Browse doctors by specialty (cards)
+✔ Doctor detail page:
+   - Profile image
+   - Name, specialization, experience, rating
+   - Available time slots (dummy data)
+✔ Appointment booking modal:
+   - Select date
+   - Select available time slot
+   - Confirm appointment (dummy API)
+
+4. PATIENT DASHBOARD
+✔ View upcoming appointments
+✔ Reschedule appointment
+✔ Cancel appointment
+✔ Profile page
+
+5. DOCTOR DASHBOARD
+✔ View today’s appointments
+✔ Approve / reject appointments
+✔ Manage availability (weekly schedule)
+✔ Profile settings
+
+6. ADMIN DASHBOARD
+✔ Manage doctors (list, add, edit, delete)
+✔ Manage patients
+✔ Manage specialties
+✔ View all appointments (table)
+✔ Analytics cards
+
+7. VIDEO CONSULTATION PAGE
+- Simple placeholder page with “Join Video Call” button
+
+8. GLOBAL FEATURES
+✔ Protected routes (redirect if not logged in)
+✔ Navbar + Footer
+✔ Toast notifications
+✔ Responsive UI for mobile + desktop
+✔ axios API helper with:
+   - GET, POST, PUT, DELETE templates
+   - global baseURL from .env.local
+
+9. PROJECT STRUCTURE
+- app/
+- components/
+- lib/api.ts
+- context/AuthContext.tsx
+- hooks/
+- types/
+- utils/
+- styles/
+
+10. OUTPUT REQUIREMENTS
+→ Generate full Next.js folder structure  
+→ Generate all pages, components, forms  
+→ Generate auth logic (frontend only)  
+→ Use dummy API endpoints that I will replace with Django  
+→ Provide instructions on how to run the app
+
+This system must look clean, modern, responsive, and fully working as a frontend.

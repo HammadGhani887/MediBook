@@ -1,0 +1,145 @@
+I want you to generate a complete frontend for an Online Doctor Appointment Booking System using Next.js 14 (App Router), React, TailwindCSS, and Axios. Backend will be Django REST Framework — just prepare the frontend UI + API integration layer (no backend code).
+
+📌 Main Features Required
+
+Authentication (JWT-based UI only)
+
+Patient Login / Register
+
+Doctor Login / Register
+
+Admin Login
+
+Save JWT token in localStorage
+
+Protected routes based on role
+
+Home Page
+
+Hero section
+
+Search doctors by specialty
+
+List of popular specialties
+
+Browse doctors section
+
+Doctor Module
+
+Doctor listing with filters
+
+Doctor profile page:
+
+Name, Photo, Experience, Fee, About, Ratings
+
+Available time slots
+
+Appointment booking modal:
+
+Select date
+
+Select time slot
+
+Confirm booking
+
+Patient Dashboard
+
+View upcoming appointments
+
+Cancel / reschedule appointment
+
+Edit profile
+
+Doctor Dashboard
+
+Today’s appointments list
+
+Accept/Reject appointments
+
+Manage weekly availability
+
+Update doctor profile
+
+Admin Dashboard
+
+Manage doctors
+
+Manage patients
+
+Manage specialties
+
+Appointments overview
+
+Analytics cards
+
+Video Consultation (Frontend Placeholder)
+
+“Join Call” page
+
+UI only
+
+📌 Technical Requirements
+
+Next.js 14 App Router
+
+TypeScript
+
+TailwindCSS
+
+Axios
+
+Role-based route guards
+
+Toast notifications
+
+Loading states & error states
+
+Reusable components like:
+
+Navbar
+
+Footer
+
+Button
+
+Card
+
+Modal
+
+Input fields
+
+📌 API Integration Requirements
+
+Use Axios with a helper file:
+
+axios.create({
+  baseURL: process.env.NEXT_PUBLIC_API_URL,
+});
+
+
+Endpoints should be placeholders like:
+
+/auth/login/
+/auth/register/
+/doctors/
+/appointments/
+
+
+Make sure every page calls dummy API functions so I can connect my Django backend later.
+
+📌 Output Format
+
+Generate:
+
+✔ Full folder structure
+✔ All pages
+✔ All components
+✔ API helper files
+✔ Example environment variables
+✔ Instructions to run the project
+
+❗ VERY IMPORTANT
+
+Do not generate backend.
+Do not use Replit Auth.
+Everything must work with custom JWT auth from Django.

@@ -43,7 +43,7 @@
   --chart-3: 183 60% 32%;
   --chart-4: 193 58% 33%;
   --chart-5: 163 62% 31%;
-  --font-sans: Open Sans, sans-serif;
+  --font-sans: Inter, system-ui, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
   --radius: .5rem;
